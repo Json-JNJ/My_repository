@@ -1,6 +1,6 @@
 {
   "name": "@local/fast-context",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "A one-call workspace brief plus a small persistent notebook of reusable project hints.",
   "repository": {

@@ -96,6 +96,7 @@ test('brief, remember, recall, dedupe, and forget work through the registered to
   assert.equal(empty.brief.cwd, dir)
   assert.deepEqual(empty.brief.notes, [])
   assert.equal(empty.brief.project.manifests[0].name, 'tool-fixture')
+  assert.deepEqual(JSON.parse(JSON.stringify(empty)), empty)
   assert.match(firstLoad.tool.output.render({}, empty)[0].text, /Notes: none saved/)
 
   const saved = await firstLoad.tool.execute({ action: 'remember', text: 'Run node --test', source: 'package.json' }, exec)

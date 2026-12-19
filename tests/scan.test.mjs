@@ -67,6 +67,7 @@ test('summarizes a Node workspace while skipping noise and deep files', async t 
   assert.ok(!brief.top.includes('node_modules/'))
   assert.ok(!brief.top.includes('dist/'))
   assert.equal(brief.git, undefined)
+  assert.deepEqual(JSON.parse(JSON.stringify(brief)), brief)
   assert.deepEqual(brief.project.types, ['Node.js'])
   assert.deepEqual(brief.project.manifests, [{
     path: 'package.json', kind: 'npm', name: 'fixture-app', version: '1.2.3', packageManager: 'pnpm@10.0.0',
@@ -171,6 +172,8 @@ test('reports Git branch, counts, changed states, and recent commits', async t =
   assert.equal(brief.git.branch, 'main')
   assert.equal(brief.git.detached, false)
   assert.equal(brief.git.head, head)
+  assert.deepEqual(Object.keys(brief.git).filter(key => brief.git[key] === undefined), [])
+  assert.deepEqual(JSON.parse(JSON.stringify(brief)), brief)
   assert.deepEqual(brief.git.counts, { total: 3, staged: 1, unstaged: 2, untracked: 1, conflicted: 0 })
   const states = Object.fromEntries(brief.git.files.map(file => [file.path, file.state]))
   assert.equal(states['src/index.js'], 'both')

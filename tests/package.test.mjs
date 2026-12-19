@@ -10,7 +10,7 @@ const exists = async path => access(path).then(() => true, () => false)
 test('manifest, locales, patch, icon, and packaged sources are consistent', async () => {
   const manifest = JSON.parse(await readFile(join(root, 'package.json'), 'utf8'))
   assert.equal(manifest.name, '@local/fast-context')
-  assert.equal(manifest.version, '1.0.0')
+  assert.equal(manifest.version, '1.0.1')
   assert.equal(manifest.private, true)
   assert.equal(manifest.type, 'module')
   assert.match(manifest.engines.dsh, /^\^0\.3\.0-rc\.4$/)
