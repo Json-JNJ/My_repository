@@ -1,0 +1,12 @@
+# Dependencies and build output
+node_modules/
+coverage/
+dist/
+*.tgz
+
+# Local tooling and OS files
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/

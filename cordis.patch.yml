@@ -1,0 +1,4 @@
+- insert:
+    - id: fast-context
+      name: '@local/fast-context'
+      config: {}

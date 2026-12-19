@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Quick Context",
+    "description": "Gives the agent a one-call workspace brief and a small persistent notebook of reusable project hints. Call fast_context with action brief for Git state, manifests and scripts, a shallow file map, and saved notes; use remember to save a concise fact or command and forget to remove one by id. Notes are unverified, may become stale, and are stored in plain JSON in the local DSH profile, scoped to the working directory; do not store passwords or tokens. Verify notes against the workspace before relying on them. Enabling adds one tool definition to each request and makes no extra model requests.",
+    "detail": "docs/DETAIL.md"
+  }
+}
